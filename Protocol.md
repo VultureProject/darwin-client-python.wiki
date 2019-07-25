@@ -36,6 +36,7 @@ Create a Darwin packet instance.
 - **response\_type** (`str`): the response type which tells what Darwin is expected to do. `"no"` to not answer anything, `"back"` to answer back to us, `"darwin"` to send the answer to the next filter, and `"both"` to apply both the `"back"` and `"darwin"` response types
 - **filter\_code** (`int`): the filter code to be provided
 - **body\_size** (`int`): the size of the body sent to Darwin
+- **event\_id** (`str`): a string that represents an UUID, associated with a Darwin call. Useful with asynchronous calls, to bind the results
 - **certitude\_size** (`int`): the number of certitude values returned. Default is `0`
 - **certitude\_list** (`list`): the Darwin certitude list. Default is `[]`. A certitude has to be superior or equal to `0`. If an error occurs, the certitude will be strictly superior to `100`
 - **max\_certitude\_size** (`int`): the maximum number of certitudes that can be stored in the `darwinprotocol.DarwinPacket` object. Default is `darwinprotocol.DarwinPacket.DEFAULT_MAX_CERTITUDE_SIZE`

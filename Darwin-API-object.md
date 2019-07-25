@@ -69,7 +69,7 @@ Perform an API call to Darwin, and return the result. This function is useful to
 
 #### Returns
 
-`int`: the Darwin result.
+`int`: if the call is synchronous, the Darwin result is returned. If no result are available, None is returned. If the call is asynchronous, the event ID is returned.
 
 
 ### bulk\_call
@@ -83,7 +83,7 @@ bulk_call(self,
           **kwargs)
 ```
 
-Perform a bulk API call to Darwin, and return the results.
+Perform an API call to Darwin, and return the results or the event ID, depending on wheter the call is asynchronous or not.
 
 #### Parameters
 
@@ -116,7 +116,7 @@ Perform an API call to Darwin, and return the results.
 
 #### Returns
 
-`dict`: the Darwin results. Currently, the dictionary only contains them, stored in a `"certitude_list"` key.
+`dict`: if the call is synchronous, the Darwin results are returned as a dictionary, stored in a `"certitude_list"` key. If the call is asynchronous, the event ID is returned
 
 ### close
 

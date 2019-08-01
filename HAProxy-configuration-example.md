@@ -75,10 +75,4 @@ backend darwin_session
 
       server darwin_session unix@/var/sockets/darwin/session_1.sock
 
-backend darwin_injection
-      mode              tcp
-      timeout server    1m
-      timeout connect   5s
-
-      server darwin_injection unix@/var/sockets/darwin/injection_1.sock
 ```

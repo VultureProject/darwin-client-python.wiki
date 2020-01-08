@@ -116,7 +116,11 @@ Perform an API call to Darwin, and return the results.
 
 #### Returns
 
-`dict`: if the call is synchronous, the Darwin results are returned as a dictionary, stored in a `"certitude_list"` key. If the call is asynchronous, the event ID is returned
+If the call is synchronous the Darwin results are returned as a dictionary:
+- `"certitude_list"`: the list of certitudes returned by darwin
+- `"body"`: the body of the response
+
+If the call is asynchronous, the event ID is returned.
 
 ### close
 
